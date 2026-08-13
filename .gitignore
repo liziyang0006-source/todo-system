@@ -1,0 +1,25 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 环境变量（含数据库密码，绝不能提交）
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Streamlit 缓存
+.streamlit/
+
+# IDE 配置
+.idea/
+.vscode/
+.trae/
+*.iml
